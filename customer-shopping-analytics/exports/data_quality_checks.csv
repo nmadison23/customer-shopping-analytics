@@ -1,0 +1,10 @@
+captured_at,check_name,check_value,threshold_min,threshold_max,pass
+2025-12-17 10:23:01.984751-06,stg_row_count,3900,,,
+2025-12-17 10:23:01.984751-06,missing_customer_id_rate,0.000000,0,0.001,t
+2025-12-17 10:23:01.984751-06,missing_purchase_amount_rate,0.000000,0,0.05,t
+2025-12-17 10:23:01.984751-06,age_out_of_range_rate,0.000000,0,0.01,t
+2025-12-17 10:23:01.984751-06,purchase_amount_out_of_range_rate,0.000000,0,0.01,t
+2025-12-17 10:23:01.984751-06,review_rating_out_of_range_rate,0.000000,0,0.01,t
+2025-12-17 10:23:01.984751-06,duplicate_record_rate,0.00000000000000000000,0,0.01,t
+2025-12-17 10:23:01.984751-06,distinct_customers,3900,,,
+2025-12-17 10:23:01.984751-06,distinct_items,25,,,

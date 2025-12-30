@@ -1,0 +1,3 @@
+discount_group,promo_group,records,avg_purchase_amount,avg_review_rating,subscription_rate
+discount,promo,1677,59.2790697674418605,3.7396541443053071,0.6279
+no_discount,no_promo,2223,60.1304543409806568,3.7577147998200630,0.0000

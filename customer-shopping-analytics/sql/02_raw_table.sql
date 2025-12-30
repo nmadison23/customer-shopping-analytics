@@ -1,0 +1,20 @@
+CREATE TABLE raw.customer_shopping_behavior_raw (
+  customer_id text,
+  age text,
+  gender text,
+  item_purchased text,
+  category text,
+  purchase_amount_usd text,
+  location text,
+  size text,
+  color text,
+  season text,
+  review_rating text,
+  subscription_status text,
+  shipping_type text,
+  discount_applied text,
+  promo_code_used text,
+  previous_purchases text,
+  payment_method text,
+  frequency_of_purchases text
+);
